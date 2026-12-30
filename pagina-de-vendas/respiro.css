@@ -1,0 +1,115 @@
+.hero__acao,.viagem .btn,.lados__sim .btn,.pt .btn{margin-top:40px}
+.resposta .ponte{margin-bottom:40px}
+.faq .btn{margin-top:44px}
+.hero__sub,.viagem__sub,.pista__cab p,.pt__txt>p,.final__txt h2+p{margin-top:24px}
+.viagem li p,.como li p{margin-top:9px}.quatro li p,.mo p{margin-top:12px}.dentro strong{margin-bottom:12px}.lados__nao strong{margin-bottom:8px}
+.dentro ul{margin-bottom:48px}.como ol{margin-bottom:44px}.oferta ul{margin-bottom:40px}
+.resposta{padding-block:var(--py)}
+.depois__cab{padding-top:var(--py)}
+.oferta__micro{margin-top:24px}
+.ponte,.quadro td{text-wrap:balance}
+@media(min-width:901px){
+.topo{padding-top:32px}
+.hero{--tp:clamp(140px,22.5svh,205px);--hh:clamp(calc(var(--tp) + 656px),92svh,940px);height:var(--hh)}
+.hero__txt{padding:var(--tp) 0 0;justify-content:flex-start}
+.hero__placa{bottom:52px}
+.enganos,.quatro,.cartao,.mods,.quadro{padding-block:var(--py)}
+.enganos h2,.quatro h2,.quadro h2{padding:0;margin:0 var(--margem)}
+.enganos__varao{padding-top:0;margin-top:60px}
+.enganos__fim,.quatro__fim,.mods__fim,.quadro__fim{padding-top:60px}
+.quadro__caixa{margin-top:56px}
+.pista__cab,.dentro__cab{padding-top:var(--py)}
+.pista__fim{padding-bottom:var(--py)}
+.oferta,.viagem__txt,.lados__sim,.lados__nao,.como__txt{padding-block:var(--py)}
+.pt__txt{padding-block:var(--py) 110px}
+.pt__fora{padding-block:72px}
+.dentro__pe,.ensina__pe{padding-bottom:var(--py)}
+.ensina__txt{top:var(--py)}.ensina__pe{row-gap:44px}
+.janelas{padding:var(--py) var(--margem)}.janelas ul{margin:56px 0}
+.faq{padding-top:var(--py)}.faq h2{top:96px}
+.final__txt{padding:var(--py) 0 214px}.final .hero__placa{bottom:124px}
+.palco{margin-top:48px}
+.cena{margin-bottom:calc(var(--cor) + 44px)}
+}
+@media(min-width:1201px){
+.hero__txt{width:540px}
+.hero__foto img{object-position:min(0px,max(calc(100vw - var(--hh)*2.357),calc(50vw + 10px - var(--hh)*1.326))) 60%}
+.hero::before{background:linear-gradient(90deg,rgba(23,5,6,.62),rgba(23,5,6,.4) 38%,rgba(23,5,6,0) 56%),linear-gradient(0deg,rgba(23,5,6,.86),rgba(23,5,6,0) 24%),linear-gradient(180deg,rgba(23,5,6,.82),rgba(23,5,6,.5) 9%,rgba(23,5,6,0) 21%)}
+.q{width:300px}.q--b{width:270px}
+.viagem__txt{width:calc(var(--margem) + 520px);padding-block:var(--py)}
+.viagem>img{right:-5%}
+.passe{margin:56px calc(var(--margem) + 10px)}
+.pista{--pw:max(calc(100vw + 30px),min(124vw,1786px));min-height:1040px}
+.pista__foto{width:var(--pw);left:calc((100vw - var(--pw))*.4167);bottom:70px;-webkit-mask-image:linear-gradient(transparent,#000 34%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 34%,#000 88%,transparent)}
+.pista::before{background:linear-gradient(rgba(7,20,38,.72),rgba(7,20,38,.3) 38%,rgba(9,17,25,0) 60%,#0a131c 94%)}
+.talao{padding-top:var(--py)}
+.lados{grid-template-columns:calc(var(--margem) + 450px) minmax(0,1fr) calc(var(--margem) + 370px);background:linear-gradient(90deg,#ecdfdc 0 calc(var(--margem) + 600px),#12060a 0)}
+.lados::after{left:auto;right:calc(var(--margem) + 370px);width:150px}
+.lados__sim{padding-left:var(--margem);padding-right:32px}
+.lados__nao{padding-left:32px;padding-right:var(--margem)}
+.pt__txt{width:calc(var(--margem) + 500px)}.pt h2{width:540px}
+.pt__foto{object-position:min(0px,calc(50vw - 970px)) 50%}
+.dentro picture{--w:min(100vw,1560px);position:relative;overflow:visible;width:calc(var(--w)*1.26);margin:calc(var(--w)*-.06) 0 calc(var(--w)*-.045) calc(50% - var(--w)*.69)}
+.dentro__cena{width:100%;margin:0}
+.como__txt{padding-left:80px}.como>img{height:0;min-height:100%}
+.ensina__foto{margin-left:-16%;height:min(51.8vw,840px);object-fit:cover;object-position:50% 60%}
+.ensina__txt{width:520px}
+.oferta{grid-template-columns:540px minmax(0,1fr);gap:60px;padding-block:var(--py)}
+.oferta__mala{width:min(107%,820px);margin-right:0}
+.oferta__etq{container-type:inline-size}.oferta__etq span{font-size:33.5cqw}
+.final{min-height:960px}
+.final__foto{object-position:min(0px,max(calc(100vw - 2121px),calc(50vw - 1010px))) 60%}
+.final__txt{width:540px}
+}
+@media(min-width:1600px){.pista{min-height:1130px}}
+@media(min-width:1561px){
+.dentro picture::before,.dentro picture::after{content:"";position:absolute;top:0;bottom:0;width:600px;transform:scaleX(-1);background:url(img/tela.webp) 0 0/7864px 100% no-repeat;pointer-events:none;-webkit-mask-image:linear-gradient(transparent 3%,#000 26%,#000 80%,transparent 96%);mask-image:linear-gradient(transparent 3%,#000 26%,#000 80%,transparent 96%)}
+.dentro picture::before{right:100%}.dentro picture::after{left:100%;background-position:100% 0}
+}
+@media(max-width:1200px) and (min-width:901px){
+.hero{--hh:calc(var(--tp) + 660px)}
+.hero__foto img{width:100%;right:auto;left:0;object-position:min(0px,max(calc(100vw - var(--hh)*2.357),calc(50vw - 20px - var(--hh)*1.326))) 60%}
+.hero::before{background:linear-gradient(90deg,#120304 26%,rgba(18,3,4,.6) 46%,rgba(18,3,4,0) 62%),linear-gradient(0deg,rgba(23,5,6,.86),rgba(23,5,6,0) 24%)}
+.final__txt{margin-left:var(--margem)}
+.cartao{background-size:cover}
+.enganos__fim{padding-top:92px}
+.pista{min-height:980px}.pista__foto{bottom:70px;-webkit-mask-image:linear-gradient(transparent,#000 34%,#000 88%,transparent);mask-image:linear-gradient(transparent,#000 34%,#000 88%,transparent)}
+.pista::before{background:linear-gradient(rgba(7,20,38,.72),rgba(7,20,38,.3) 38%,rgba(9,17,25,0) 60%,#0a131c 94%)}
+.talao{padding-top:var(--py)}
+.pt__foto{object-position:30% 50%}
+.ensina__txt{top:auto;padding-block:var(--py) 72px}
+.ensina__pe{margin-top:0}
+.janelas ul{row-gap:56px}
+.lados__sim{padding-right:28px}.lados__nao{padding-left:20px}
+.passe{margin-block:56px}
+}
+@media(max-width:900px){
+.resposta .ponte{margin-top:36px}
+.q--b{right:var(--margem)}
+.enganos__varao{margin-top:44px;clip-path:inset(0 calc(var(--margem)*-1) -50px calc(var(--margem)*-1))}
+.enganos__fim .btn,.quatro__fim .btn,.cartao__fim .btn,.mods__fim .btn,.quadro__fim .btn,.pista__fim .btn{margin-top:40px}
+.cartao__cab p,.mods__cab p,.dentro__cab p{margin-top:24px}
+.viagem ol{margin-block:36px}
+.quatro__linha{margin-top:36px}.quatro__fim{padding-top:20px}
+.passe{margin:44px var(--margem)}.passe li{padding:26px 16px 28px 22px!important}.cartao__fim{padding-top:16px}
+.talao{margin-top:48px;width:100%;z-index:1}.pista__fim{padding-top:36px}
+.pt__txt{padding-top:352px}
+.faq__ceu{width:calc(180% + var(--margem)*2);margin-left:calc(-80% - var(--margem))}
+.ensina__txt{margin-top:-60px}
+.lados__sim h3{margin-top:40px}.lados__nao{padding-top:var(--py)}
+.mods__grelha{padding-top:48px}
+.pt__fora{padding-block:56px}.pt__fora p+p{margin-top:20px}
+.dentro{padding-top:var(--py)}.dentro__pe{padding-top:24px}.dentro ul{gap:28px}
+.como__txt{padding-top:72px}
+.ensina__pe ul{gap:24px;margin:28px 0 44px}
+.quadro__caixa{margin:44px var(--margem) 0}.quadro tbody td{padding:20px 22px}
+.oferta{padding-top:72px;gap:36px}
+.janelas ul{margin-top:48px}.janelas li{margin-bottom:48px}.janelas li>p{margin-top:16px}
+.faq h2{margin-bottom:36px}
+.final__txt{padding-bottom:36px}
+.hero__placa{padding-block:28px 48px}.final .hero__placa{padding-bottom:128px}
+}
+@media(max-width:900px) and (min-width:561px){.enganos__varao{gap:0 32px;clip-path:inset(0 calc(var(--margem)*-1) -90px)}.enganos__fim{padding-top:96px}.hero{padding-top:630px}.pt__txt{padding-top:504px}
+main .btn{padding-inline:32px}
+.oferta__etq{container-type:inline-size}.oferta__etq span{font-size:33.5cqw}
+.ensina h2{font-size:min(120px,17.4vw)}}
